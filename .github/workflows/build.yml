@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q ExamCountdown-Android-Source.zip -d source
+          unzip -q ExamCountdown-v2-Source.zip -d source
           cp -R source/ExamCountdown/. .
           sed -i '/p\.letterSpacing =/d' app/src/main/java/com/examcountdown/app/WallpaperRenderer.kt
 
